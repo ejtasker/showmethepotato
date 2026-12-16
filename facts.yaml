@@ -128,6 +128,9 @@ facts:
 
   - text: "Autobots, roll out! 🚀 The MMX spacecraft was developed by Mitsubishi Electric (also known as MELCO) at their Kamakura Works facility! ⚒️ MELCO are referred to as... Contractor Prime! OK, OK, actually the Prime Contractor."
 
+  - text: "Developed with NHK, the MMX Super Hi-Vision (SHV) cameras build on the HDTV camera for JAXA’s Kaguya lunar orbiter. Adapting for near Mars was a challenge, but SHV will capture the highest-resolution images ever of the Mars system! 📷 Earthrise with HDTV."
+    image: images/kaguya_earthrise.jpg
+    alt: "Photograph of the lunar surface with the Earth rising in the background, captured by the HDTV camera onboard JAXA's Kaguya lunar orbiter. Credit JAXA/NHK."
 
   
 
